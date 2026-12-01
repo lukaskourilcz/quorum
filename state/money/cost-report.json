@@ -1,14 +1,14 @@
 {
   "schemaVersion": "cost-report/1",
-  "generatedAt": "2026-11-08T10:55:03.739Z",
-  "month": "2026-11",
+  "generatedAt": "2026-12-01T09:25:43.653Z",
+  "month": "2026-12",
   "currency": "USD",
   "metered": {
     "total": {
-      "totalUsd": 0.71069,
-      "modelUsd": 0.71069,
+      "totalUsd": 0.176206,
+      "modelUsd": 0.176206,
       "mediaUsd": 0,
-      "calls": 23
+      "calls": 5
     },
     "editions": [],
     "decisions": [],
@@ -16,29 +16,23 @@
       {
         "phase": "morning",
         "ventureId": "global",
-        "cycles": 4,
-        "meteredUsd": 0.71069,
-        "comparable": {
-          "cycles": 1,
-          "envelopeUsd": 0.044826,
-          "meteredUsd": 0.179002,
-          "varianceUsd": 0.134176,
-          "overspentCycles": 1
-        }
+        "cycles": 1,
+        "meteredUsd": 0.176206,
+        "comparable": null
       }
     ]
   },
   "billed": null,
   "reconciliation": {
     "status": "unavailable",
-    "meteredUsd": 0.71069,
+    "meteredUsd": 0.176206,
     "billedUsd": null,
     "differenceUsd": null,
     "toleranceUsd": 0.01,
     "note": "PROVIDER_BILLING_ENABLED is not set, so no billing request was made."
   },
   "unreadable": {
-    "decisions": 1,
+    "decisions": 0,
     "deliveries": 0,
     "envelopes": 0,
     "ledgerRows": 0
