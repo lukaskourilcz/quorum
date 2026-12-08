@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "calendar/1",
+  "weekOf": "2026-12-07",
+  "slots": [
+    {
+      "at": "2026-12-07T05:00:00.000Z",
+      "tz": "Europe/Prague",
+      "kind": "venture-morning",
+      "status": "missed"
+    },
+    {
+      "at": "2026-12-08T05:00:00.000Z",
+      "tz": "Europe/Prague",
+      "kind": "venture-morning",
+      "status": "skipped",
+      "decisionOneLiner": "The day's spending limit was reached part-way through, so this meeting stopped early. $0.18 of the day's $1.00 limit is spent; nobody left to speak was asked."
+    },
+    {
+      "at": "2026-12-09T05:00:00.000Z",
+      "tz": "Europe/Prague",
+      "kind": "venture-morning",
+      "status": "scheduled"
+    },
+    {
+      "at": "2026-12-10T05:00:00.000Z",
+      "tz": "Europe/Prague",
+      "kind": "venture-morning",
+      "status": "scheduled"
+    },
+    {
+      "at": "2026-12-11T05:00:00.000Z",
+      "tz": "Europe/Prague",
+      "kind": "venture-morning",
+      "status": "scheduled"
+    },
+    {
+      "at": "2026-12-12T05:00:00.000Z",
+      "tz": "Europe/Prague",
+      "kind": "venture-morning",
+      "status": "scheduled"
+    },
+    {
+      "at": "2026-12-13T05:00:00.000Z",
+      "tz": "Europe/Prague",
+      "kind": "venture-morning",
+      "status": "scheduled"
+    }
+  ]
+}
