@@ -33,7 +33,8 @@
       "at": "2026-12-11T05:00:00.000Z",
       "tz": "Europe/Prague",
       "kind": "venture-morning",
-      "status": "scheduled"
+      "status": "skipped",
+      "decisionOneLiner": "The day's spending limit was reached part-way through, so this meeting stopped early. $0.18 of the day's $1.00 limit is spent; nobody left to speak was asked."
     },
     {
       "at": "2026-12-12T05:00:00.000Z",

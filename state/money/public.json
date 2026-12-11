@@ -1,6 +1,6 @@
 {
   "schemaVersion": "money-public/1",
-  "generatedAt": "2026-12-10T08:35:58.407Z",
+  "generatedAt": "2026-12-11T09:53:40.140Z",
   "quarter": {
     "id": "2026-Q1",
     "start": "2026-08-03",
@@ -12,13 +12,13 @@
         "venture": "company",
         "name": "Scheduled windows with a valid recorded result",
         "unit": "ratio",
-        "actual": 0.56030534,
+        "actual": 0.55945122,
         "target": 0.95,
         "direction": "at-least",
         "critical": true,
         "status": "off-track",
         "paceTarget": 0.95,
-        "attainmentRatio": 0.58979509,
+        "attainmentRatio": 0.58889602,
         "rampActive": false,
         "reason": null
       },
@@ -537,13 +537,13 @@
         "venture": "caught-up",
         "name": "Days ending with an edition or a stated reason",
         "unit": "ratio",
-        "actual": 0.29230769,
+        "actual": 0.29007634,
         "target": 1,
         "direction": "at-least",
         "critical": false,
         "status": "off-track",
         "paceTarget": 1,
-        "attainmentRatio": 0.29230769,
+        "attainmentRatio": 0.29007634,
         "rampActive": false,
         "reason": null
       },
@@ -552,13 +552,13 @@
         "venture": "mma-files",
         "name": "Days ending with a published run record",
         "unit": "ratio",
-        "actual": 0.16153846,
+        "actual": 0.16030534,
         "target": 1,
         "direction": "at-least",
         "critical": false,
         "status": "off-track",
         "paceTarget": 1,
-        "attainmentRatio": 0.16153846,
+        "attainmentRatio": 0.16030534,
         "rampActive": false,
         "reason": null
       },
@@ -597,13 +597,13 @@
         "venture": "titty-tuesdays",
         "name": "Marketing ideas recorded per week",
         "unit": "count",
-        "actual": 0.59230769,
+        "actual": 0.58778626,
         "target": 5,
         "direction": "at-least",
         "critical": false,
         "status": "off-track",
         "paceTarget": 5,
-        "attainmentRatio": 0.11846154,
+        "attainmentRatio": 0.11755725,
         "rampActive": false,
         "reason": null
       },
@@ -642,13 +642,13 @@
         "venture": "goviral",
         "name": "Trend snapshots stored per week",
         "unit": "count",
-        "actual": 0.05384615,
+        "actual": 0.05343511,
         "target": 1,
         "direction": "at-least",
         "critical": false,
         "status": "off-track",
         "paceTarget": 1,
-        "attainmentRatio": 0.05384615,
+        "attainmentRatio": 0.05343511,
         "rampActive": false,
         "reason": null
       },
@@ -657,13 +657,13 @@
         "venture": "goviral",
         "name": "Marketing ideas recorded per week",
         "unit": "count",
-        "actual": 0.32307692,
+        "actual": 0.32061069,
         "target": 3,
         "direction": "at-least",
         "critical": false,
         "status": "off-track",
         "paceTarget": 3,
-        "attainmentRatio": 0.10769231,
+        "attainmentRatio": 0.10687023,
         "rampActive": false,
         "reason": null
       },
@@ -1260,8 +1260,8 @@
     "currency": "USD",
     "api": {
       "month": "2026-12",
-      "monthlyUsd": 0.530721,
-      "cumulativeUsd": 36.66913595
+      "monthlyUsd": 0.707567,
+      "cumulativeUsd": 36.84598195
     },
     "fixed": {
       "monthlyUsd": 22.99,
@@ -1353,8 +1353,8 @@
         "sourceNote": null
       }
     ],
-    "totalMonthlyBurnUsd": 23.520721,
-    "cumulativeSpendUsd": 128.62913595
+    "totalMonthlyBurnUsd": 23.697567,
+    "cumulativeSpendUsd": 128.80598195
   },
   "revenue": {
     "recognizedUsd": 0
