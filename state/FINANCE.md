@@ -12,17 +12,17 @@ company total and never expands the $25.00 model/API share or $1.00 daily model/
 
 <!-- BEGIN GENERATED: read from state/budget/ledger.json. Do not edit by hand. -->
 
-As of 2026-12-16 09:11 UTC.
+As of 2026-12-17 10:49 UTC.
 
 | Metric | Value |
 | --- | ---: |
 | Recognized revenue | unavailable |
 | Refunds | unavailable |
 | Payment fees | unavailable |
-| Text and image API spend | $38.09 |
+| Text and image API spend | $38.27 |
 | Treasury spend | $0.00 |
 | Other verified operating cost | $0.00 |
-| Total verified operating cost | $38.09 |
+| Total verified operating cost | $38.27 |
 | Gross profit | unavailable |
 
 By project:
@@ -30,7 +30,7 @@ By project:
 | Project | API spend |
 | --- | ---: |
 | DNESKAi (`caught-up`) | $19.20 |
-| Company-wide | $13.13 |
+| Company-wide | $13.31 |
 | MMA Files | $2.54 |
 | marketingShark | $1.54 |
 | Titty Tuesdays | $0.83 |
