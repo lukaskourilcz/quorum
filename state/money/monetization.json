@@ -2,7 +2,7 @@
   "schemaVersion": "monetization-readiness/2",
   "posture": "information-only",
   "executionEnabled": false,
-  "generatedAt": "2026-12-17T10:38:14.840Z",
+  "generatedAt": "2026-12-18T10:06:34.664Z",
   "methods": [
     {
       "id": "caught-up-sponsorship",
