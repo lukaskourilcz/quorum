@@ -1,14 +1,14 @@
 {
   "schemaVersion": "cost-report/1",
-  "generatedAt": "2026-12-18T10:15:37.175Z",
+  "generatedAt": "2026-12-19T09:52:01.488Z",
   "month": "2026-12",
   "currency": "USD",
   "metered": {
     "total": {
-      "totalUsd": 2.308334,
-      "modelUsd": 2.308334,
+      "totalUsd": 2.486535,
+      "modelUsd": 2.486535,
       "mediaUsd": 0,
-      "calls": 65
+      "calls": 70
     },
     "editions": [],
     "decisions": [],
@@ -16,8 +16,8 @@
       {
         "phase": "morning",
         "ventureId": "global",
-        "cycles": 13,
-        "meteredUsd": 2.308334,
+        "cycles": 14,
+        "meteredUsd": 2.486535,
         "comparable": null
       }
     ]
@@ -25,7 +25,7 @@
   "billed": null,
   "reconciliation": {
     "status": "unavailable",
-    "meteredUsd": 2.308334,
+    "meteredUsd": 2.486535,
     "billedUsd": null,
     "differenceUsd": null,
     "toleranceUsd": 0.01,
